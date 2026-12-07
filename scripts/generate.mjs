@@ -53,6 +53,8 @@ const PROJECTS = [
     description: "Alamos alerting (aPager PRO, AMweb) as Home Assistant sensors and events, incl. alert feedback." },
   { slug: "gemuetlich", name: "Gemütlich", live: "https://gemuetlich.goscinski.dev", tag: "live",
     description: "Turns a TV into a cosy room with a live-generated fireplace, weather and ambience scenes." },
+  { slug: "regalblick", name: "Regalblick", repo: "sebiweise/regalblick", tag: "e-ink",
+    description: "Turns an old jailbroken Kindle into a rotating book-cover display on the shelf, run from Home Assistant." },
 ];
 
 const LINKS = [
